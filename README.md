@@ -1,86 +1,112 @@
-# Senarai Chatbot AI Free Tier Terbaik (Mengikut Kategori & Ranking)
+# Free AI Chatbots
 
-> **Dikemaskini:** Disember 2026  
-> Semua chatbot dalam senarai ini mempunyai status **Free Selamanya** *(tiada pelan chat berbayar / open-source)* atau **Free Tier Berterusan** *(kuota diperbaharui secara berkala — bukan sekadar trial sementara)*.
+![Updated](https://img.shields.io/badge/Updated-December%202026-2563eb?style=flat-square)
+![Pricing](https://img.shields.io/badge/Cost-Free%20Forever%20%26%20Generous%20Free%20Tiers-16a34a?style=flat-square)
+![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square)
+
+A curated, ranked directory of the best **free-forever** and **generous ongoing free-tier** AI chatbots, organized by real-world use case. Every entry below works without a credit card and renews periodically (or runs unlimited for free) — no one-time expiring trials.
+
+*Verified against official provider plans as of December 2026.*
+
+## Table of Contents
+
+- [Quick Start: The Essential 5-Chatbot Stack](#quick-start-the-essential-5-chatbot-stack)
+- [1. Daily Drivers](#1-daily-drivers)
+- [2. Coding, Math, and Reasoning](#2-coding-math-and-reasoning)
+- [3. Writing and Long Documents](#3-writing-and-long-documents)
+- [4. Research, Cited Search, and Study](#4-research-cited-search-and-study)
+- [5. Real-Time News and Casual Chat](#5-real-time-news-and-casual-chat)
+- [6. Privacy-First, No-Login, and Local AI](#6-privacy-first-no-login-and-local-ai)
+- [Privacy and Free-Tier Caveats](#privacy-and-free-tier-caveats)
+- [Contributing](#contributing)
 
 ---
 
-## Ringkasan Pantas: Combo "Wajib Simpan" (5 Chatbot)
+## Quick Start: The Essential 5-Chatbot Stack
 
-Kalau tak mahu pening atau buka terlalu banyak tab, 5 pilihan ini sudah cukup untuk cover ~95% kerja harian secara percuma:
+If you do not want tab overload, these five free tools cover ~95% of everyday workflows without paying a cent:
 
-1. **[ChatGPT](https://chatgpt.com)** *(atau [Gemini](https://gemini.google.com))* — Chat harian & kerja umum tanpa risau had teks
-2. **[Claude](https://claude.ai)** — Penulisan natural & coding berkualiti tinggi
-3. **[DeepSeek](https://chat.deepseek.com)** — Reasoning berat, matematik & coding tanpa had *(elak masukkan data sulit)*
-4. **[Perplexity](https://www.perplexity.ai)** + **[Gemini Notebook](https://notebook.google.com)** — Research web ber-citation & ulang kaji dokumen/PDF
-5. **[Duck.ai](https://duck.ai)** — Soalan cepat & privasi tinggi tanpa login
+1. **[ChatGPT](https://chatgpt.com)** *(or [Google Gemini](https://gemini.google.com))* — Everyday questions, brainstorming, and general tasks without worrying about text message caps.
+2. **[Claude](https://claude.ai)** — Natural writing, document analysis, and clean code structure.
+3. **[DeepSeek](https://chat.deepseek.com)** — Heavy reasoning, math, and coding backup with virtually no daily cap *(avoid sensitive data)*.
+4. **[Perplexity](https://www.perplexity.ai)** + **[Gemini Notebook](https://notebook.google.com)** — Cited web research and deep studying across your own PDFs and notes.
+5. **[Duck.ai](https://duck.ai)** — Fast, private queries across multiple models with zero account required.
 
 ---
 
-## 1. Harian / All-Rounder (Daily Driver)
+## 1. Daily Drivers
 
-| Rank | Chatbot | Status | Kelebihan Free Tier | Kekurangan / Had |
+| Rank | Chatbot | Tier | What You Get | Caveats / Limits |
 | :---: | :--- | :--- | :--- | :--- |
-| **#1** | **[ChatGPT](https://chatgpt.com)** | Free Tier Berbaloi | Chat teks harian **unlimited** (model Luna), web search, Projects, Study mode, serta had terhad untuk upload fail, voice & jana imej. | Context terhad (~27K), tiada model reasoning flagship (GPT-6 Sol/Astra), ada ujian iklan di beberapa negara. |
-| **#2** | **[Google Gemini](https://gemini.google.com)** | Free Tier Berbaloi | Auto-routing model (boleh naik ke model lebih kuat bila prompt susah), jana imej **Nano Banana**, Deep Research, Gemini Live (suara/kamera/skrin), integrasi Gmail/Docs/Drive. | Tak boleh pilih model manual (Auto sahaja sejak Okt 2026), context 32K pada app free, kuota reset setiap 5 jam + had mingguan. |
-| **#3** | **[Mistral Vibe](https://chat.mistral.ai)** *(dulu Le Chat)* | Free Tier Berbaloi | Sangat laju, alternatif Eropah, ada **100+ app connectors**, hingga **5 scheduled tasks**, web search & jana imej asas. | Had mesej tak diumumkan; guna input untuk training secara default (perlu opt-out dalam Settings). |
-| **#4** | **[Microsoft Copilot](https://copilot.microsoft.com)** | Free Tier Berbaloi | Integrasi terus dengan Windows & Edge, web search Bing, voice mode & jana imej asas. | Kuota bergantung pada kapasiti server; integrasi dalam Word/Excel perlukan langganan Microsoft 365. |
+| **#1** | **[ChatGPT](https://chatgpt.com)** | Ongoing Free Tier | Unlimited everyday text chats (Luna model), web search, Projects, Study mode, plus limited uploads, voice, and image generation. | ~27K Instant context; no flagship GPT-6 Sol/Astra reasoning; ads rolling out in some regions. |
+| **#2** | **[Google Gemini](https://gemini.google.com)** | Ongoing Free Tier | Auto model routing (scales up for harder prompts), Nano Banana image generation/editing, Deep Research, Gemini Live (voice/camera/screen), tight Gmail/Docs/Drive integration. | No manual model picker since Oct 2026; 32K app context; 5-hour & weekly caps. |
+| **#3** | **[Mistral Vibe](https://chat.mistral.ai)** *(formerly Le Chat)* | Ongoing Free Tier | Fast European alternative with web search, basic image generation/editing, 100+ app connectors, and up to 5 scheduled tasks. | Unpublished message caps; trains on inputs by default (opt-out available in settings). |
+| **#4** | **[Microsoft Copilot](https://copilot.microsoft.com)** | Ongoing Free Tier | Built into Windows and Edge with Bing web search, voice mode, and basic image generation. | Capacity-throttled; Office app integration requires Microsoft 365. |
 
 ---
 
-## 2. Coding, Matematik & Reasoning Berat
+## 2. Coding, Math, and Reasoning
 
-| Rank | Chatbot | Status | Kelebihan Free Tier | Kekurangan / Had |
+| Rank | Chatbot | Tier | What You Get | Caveats / Limits |
 | :---: | :--- | :--- | :--- | :--- |
-| **#1** | **[DeepSeek](https://chat.deepseek.com)** | **Free Selamanya** *(Tiada pelan chat berbayar)* | Akses DeepSeek V4.1 Flash / V4-Pro Expert Mode, context besar (1M), hampir tiada had query harian. Sangat kuat untuk logik, math & coding. | Tiada jana imej; data diproses & disimpan di China tanpa opt-out training — **jangan masukkan data sulit/rahsia**. |
-| **#2** | **[Claude](https://claude.ai)** | Free Tier Berbaloi | Akses model **Sonnet & Haiku**, ada **Artifacts** (live preview kod/UI), code execution & cipta fail terus. Struktur kod paling kemas. | Had kuota ketat (reset setiap 5 jam + had mingguan). Tiada Opus / Claude Code. *(Privasi bagus: tidak train pada chat tanpa izin).* |
-| **#3** | **[Qwen Studio](https://chat.qwen.ai)** *(dulu Qwen Chat)* | Free Tier Berbaloi | Akses **Qwen3.8-Max**, kuat untuk coding & artifacts; boleh guna tanpa login (atau login untuk kredit imej/video harian percuma). | Ada had kuota harian (tidak diterbitkan) & terma web app untuk kegunaan peribadi/non-commercial. |
-| **#4** | **[Z.ai (GLM)](https://chat.z.ai)** | Free Tier Berbaloi | Boleh terus guna dalam **guest mode tanpa sign-in**; akses **GLM-5.3-Flash** & GLM-5.3, padu untuk bina website/kod & tugas panjang. | Model berat ada had penggunaan; pelan coding IDE adalah berasingan. |
+| **#1** | **[DeepSeek](https://chat.deepseek.com)** | **Free Forever** *(No paid chat tier)* | Full web/mobile access to DeepSeek V4.1 Flash and V4-Pro (Expert Mode), 1M context window, virtually no daily query cap; strong at math, logic, and coding. | No image generation; data stored/processed in China with no training opt-out — avoid sensitive or proprietary code. |
+| **#2** | **[Claude](https://claude.ai)** | Ongoing Free Tier | Sonnet & Haiku models, live Artifacts previews, code execution, and file creation; clean, well-structured code output. | Strict 5-hour & weekly rate limits; no Opus or Claude Code. *(Privacy-friendly: does not train on chats unless opted in.)* |
+| **#3** | **[Qwen Studio](https://chat.qwen.ai)** *(formerly Qwen Chat)* | Ongoing Free Tier | Access to Qwen3.8-Max for coding, reasoning, and artifacts; usable without login (free account adds daily image/video credits). | Unpublished daily quotas; web app terms restrict to personal, non-commercial use. |
+| **#4** | **[Z.ai (GLM)](https://chat.z.ai)** | Ongoing Free Tier | Guest mode with no login required; GLM-5.3-Flash and GLM-5.3 for web/code generation and long-horizon tasks. | Heavy models are rate-limited; dedicated IDE coding plan is paid. |
 
-> **Bonus Developer & Coding IDE:**
-> - **[Google AI Studio](https://aistudio.google.com)** — Playground percuma untuk model Gemini & Gemma 4 (kuota tinggi), siap **Build Mode** untuk buat hingga 2 full-stack web app percuma.
-> - **[GitHub Copilot Free](https://github.com/features/copilot)** — 2,000 inline code completions/bulan + AI credits untuk chat & agent terus dalam VS Code.
+> [!TIP]
+> **Bonus Free Developer & IDE Tools:**
+> - **[Google AI Studio](https://aistudio.google.com)** — Free developer playground for Gemini & Gemma 4 models, plus Build Mode (publish up to 2 full-stack apps free).
+> - **[GitHub Copilot Free](https://github.com/features/copilot)** — 2,000 inline code completions/month plus AI credits for chat and agent mode inside VS Code.
 
 ---
 
-## 3. Penulisan, Suntingan & Dokumen Panjang
+## 3. Writing and Long Documents
 
-| Rank | Chatbot | Status | Kelebihan Free Tier | Kekurangan / Had |
+| Rank | Chatbot | Tier | What You Get | Caveats / Limits |
 | :---: | :--- | :--- | :--- | :--- |
-| **#1** | **[Claude](https://claude.ai)** | Free Tier Berbaloi | Gaya penulisan paling natural (kurang "bunyi robot"), menyokong sehingga **5 Projects**, Claude Docs/Slides & memory merentas chat. | Cepat kena had 5 jam kalau hantar dokumen panjang berkali-kali. |
-| **#2** | **[ChatGPT](https://chatgpt.com)** | Free Tier Berbaloi | Terbaik untuk draf pantas, ubah nada ayat & brainstorming tanpa risau had mesej teks. | Gaya penulisan kadangkala lebih generik berbanding Claude. |
-| **#3** | **[Kimi](https://kimi.com)** | Free Tier Berbaloi | Bagus untuk hadam dokumen/PDF panjang & tugas berfasa (2 projects, 2 scheduled tasks, 500MB storage). | Guna sistem kredit token yang tidak diumumkan had tepatnya. |
+| **#1** | **[Claude](https://claude.ai)** | Ongoing Free Tier | Most natural prose among free chatbots; up to 5 Projects, cross-chat memory, and Claude Docs/Slides. | Long documents burn through the 5-hour cap quickly. |
+| **#2** | **[ChatGPT](https://chatgpt.com)** | Ongoing Free Tier | Great for fast drafting, brainstorming, and iterative rewrites with unlimited everyday text messages. | Output can feel generic without explicit style instructions. |
+| **#3** | **[Kimi](https://kimi.com)** | Ongoing Free Tier | Strong long-document/PDF reading and multi-step agent tasks (2 projects, 2 scheduled tasks, 500 MB storage). | Token-metered credit pool with unpublished free limits. |
 
 ---
 
-## 4. Research, Carian Fakta & Study (Ada Sumber / Citation)
+## 4. Research, Cited Search, and Study
 
-| Rank | Chatbot | Status | Kelebihan Free Tier | Kekurangan / Had |
+| Rank | Chatbot | Tier | What You Get | Caveats / Limits |
 | :---: | :--- | :--- | :--- | :--- |
-| **#1** | **[Perplexity](https://www.perplexity.ai)** | Free Tier Berbaloi | Carian web ber-citation **unlimited** (setiap fakta ada pautan sumber) + **3 Pro Searches sehari** + 1 Deep Research/bulan. | Model dipilih automatik; tiada jana imej pada pelan free. |
-| **#2** | **[Gemini Notebook](https://notebook.google.com)** *(dulu NotebookLM)* | Free Tier Berbaloi | Hingga **100 notebook** × **50 sumber** setiap satu (PDF, YouTube, website, Google Docs). Jawab 100% ikut sumber anda, siap **Audio Overviews (podcast AI)**, nota belajar & flashcards. | Had compute reset setiap 5 jam + had mingguan. |
-| **#3** | **[Consensus](https://consensus.app)** | Free Tier Berbaloi | Carian **unlimited** merentasi 200 juta+ kertas kajian akademik (*peer-reviewed*) + 10 Pro Analyses/bulan. | Khusus untuk bahan akademik/sains, bukan chat umum. |
+| **#1** | **[Perplexity](https://www.perplexity.ai)** | Ongoing Free Tier | Unlimited basic cited web searches (inline sources on every answer), 3 Pro Searches/day, and 1 Deep Research/month. | Automatic model selection; no image generation on Free. |
+| **#2** | **[Gemini Notebook](https://notebook.google.com)** *(formerly NotebookLM)* | Ongoing Free Tier | Up to 100 notebooks × 50 sources each (PDFs, YouTube, web pages, Google Docs); strictly grounded in your sources with Audio Overviews (AI podcasts), study guides, and flashcards. | Compute limits refresh every 5 hours up to a weekly cap. |
+| **#3** | **[Consensus](https://consensus.app)** | Ongoing Free Tier | Unlimited searches across 200M+ peer-reviewed academic papers + 10 Pro Analyses/month. | Specialized for academic/scientific literature, not general chat. |
 
 ---
 
-## 5. Isu Semasa / Real-Time & Santai
+## 5. Real-Time News and Casual Chat
 
-| Rank | Chatbot | Status | Kelebihan Free Tier | Kekurangan / Had |
+| Rank | Chatbot | Tier | What You Get | Caveats / Limits |
 | :---: | :--- | :--- | :--- | :--- |
-| **#1** | **[Grok](https://grok.com)** | Free Tier Berbaloi | Paling laju untuk berita terkini & trend *live* daripada **X (Twitter)**, termasuk Voice mode & jana imej (Imagine) terhad. | Kuota pool harian/mingguan tak diumumkan dan agak cepat habis untuk penggunaan berat. |
-| **#2** | **[Meta AI](https://www.meta.ai)** | **Free Selamanya** | Percuma terus di web, WhatsApp, Instagram & Facebook — mudah untuk soalan kasual & jana imej pantas. | Interaksi digunakan untuk personalisasi kandungan/iklan Meta; lemah untuk coding atau kerja kompleks. |
+| **#1** | **[Grok](https://grok.com)** | Ongoing Free Tier | Fast access to live X (Twitter) trends and breaking news, plus limited Voice mode and Imagine image generation. | Unpublished daily/weekly pool that depletes quickly under heavy use. |
+| **#2** | **[Meta AI](https://www.meta.ai)** | **Free Forever** | Free across web, WhatsApp, Instagram, and Facebook for casual queries and quick image/animation generation. | Interactions personalize Meta content/ads; weaker on technical tasks. |
 
 ---
 
-## 6. Privasi Tinggi, Tanpa Login & 100% Free Offline
+## 6. Privacy-First, No-Login, and Local AI
 
-| Rank | Chatbot / Tool | Status | Kelebihan | Kekurangan / Had |
+| Rank | Chatbot / Tool | Tier | What You Get | Caveats / Limits |
 | :---: | :--- | :--- | :--- | :--- |
-| **#1** | **[Duck.ai](https://duck.ai)** *(by DuckDuckGo)* | Free Tier Berbaloi *(No Login)* | **Tak perlu daftar akaun**, IP disembunyikan, sejarah chat simpan secara lokal. Boleh tukar-tukar model (Claude Haiku, GPT-6 Luna, Mistral Small, dll.) di satu tempat. | Ada had mesej harian & tiada ciri berat seperti upload fail besar. |
-| **#2** | **[LM Studio](https://lmstudio.ai)** / **[Ollama](https://ollama.com)** | **100% Free Selamanya & Unlimited** | Jalankan model *open-weight* (Gemma 4, Qwen, DeepSeek, Llama) terus di PC/laptop secara **offline & 100% privasi**, tiada had penggunaan langsung. | Perlukan RAM/GPU yang mencukupi (disyorkan sekurang-kurangnya 16GB RAM untuk prestasi lancar). |
+| **#1** | **[Duck.ai](https://duck.ai)** *(by DuckDuckGo)* | Ongoing Free Tier *(No Account)* | No sign-up required, IP/metadata anonymized, chat history kept locally; switch between multiple models (Claude Haiku, GPT-6 Luna, Mistral Small, etc.) in one interface. | Daily message cap; no heavy file uploads or deep research. |
+| **#2** | **[LM Studio](https://lmstudio.ai)** / **[Ollama](https://ollama.com)** | **Free Forever & Unlimited (Local)** | Run open-weight models (Gemma 4, Qwen, DeepSeek, Llama) completely offline on your own hardware with 100% privacy and zero rate limits. | Requires local RAM/GPU (16 GB+ RAM recommended). |
 
 ---
 
-## Shortcut Skrip Sedia Ada (`AI ChatBot.bat`)
+## Privacy and Free-Tier Caveats
 
-Fail [`AI ChatBot.bat`](./AI%20ChatBot.bat) dalam repo ini ialah skrip batch Windows ringkas yang membuka Chrome terus dengan 7 tab chatbot sekaligus (DeepSeek, Grok, Qwen, Perplexity, ChatGPT, Microsoft Copilot, dan Gemini).
+- **Training Defaults Vary:** Most free cloud tiers (ChatGPT, Gemini, Mistral Vibe, Perplexity) train on conversations by default unless you opt out in settings. Claude requires opt-in before training on your chats, while DeepSeek and Meta AI offer no consumer training opt-out — keep sensitive, client, or proprietary work offline or in privacy-respecting tiers.
+- **Dynamic Quotas:** Major providers increasingly use rolling 5-hour or weekly compute pools rather than fixed daily message counts, so limits can tighten during peak hours.
+- **No Trial Bait:** Tools that only grant one-time starter credits or time-limited trials are intentionally excluded; every tool listed here provides an ongoing free allowance or free local execution.
+
+---
+
+## Contributing
+
+Free-tier limits and model lineups shift frequently. Feel free to open an Issue or submit a Pull Request if a link, model, or free-tier cap needs an update.
