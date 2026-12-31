@@ -42,6 +42,7 @@ If you do not want tab overload, these five free tools cover ~95% of everyday wo
 | **#2** | **[Google Gemini](https://gemini.google.com)** | Ongoing Free Tier | Auto model routing (scales up for harder prompts), Nano Banana image generation/editing, Deep Research, Gemini Live (voice/camera/screen), tight Gmail/Docs/Drive integration. | No manual model picker since Oct 2026; 32K app context; 5-hour & weekly caps. |
 | **#3** | **[Mistral Vibe](https://chat.mistral.ai)** *(formerly Le Chat)* | Ongoing Free Tier | Fast European alternative with web search, basic image generation/editing, 100+ app connectors, and up to 5 scheduled tasks. | Unpublished message caps; trains on inputs by default (opt-out available in settings). |
 | **#4** | **[Microsoft Copilot](https://copilot.microsoft.com)** | Ongoing Free Tier | Built into Windows and Edge with Bing web search, voice mode, and basic image generation. | Capacity-throttled; Office app integration requires Microsoft 365. |
+| **#5** | **[Seb AI](https://sebaioffical.lovable.app)** | Ongoing Free Tier | Free AI chat with no sign-up from Seb AI Inc: unlimited free-model messages (S1 Mini, S1, S1 Pro, S2, Coder and S3), 12 premium messages a day, SebImage V1, tools and reasoning, plus an API and Seb AI Studio. All models trained by Seb AI Inc. Pushing the AI frontier. | Premium models S4 and S4.1 and SebImage V1.2 are limited on the free plan |
 
 ---
 
